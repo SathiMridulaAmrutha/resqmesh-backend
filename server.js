@@ -8,7 +8,7 @@ app.use(cors());
 app.use(express.json());
 
 // MongoDB Atlas Connection String
-const MONGO_URI = "mongodb+srv://mridulaamruthasathi_db_user:nItV3p3FSifoqLxE@cluster0.f5p8ge4.mongodb.net/resqmesh?retryWrites=true&w=majority";
+const MONGO_URI = process.env.MONGO_URI;
 
 // Connect to MongoDB
 mongoose.connect(MONGO_URI)
